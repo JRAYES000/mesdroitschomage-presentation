@@ -14,9 +14,14 @@ Chômage, CAF, santé, logement, énergie : chaque aide a son guichet, ses condi
 
 Le simulateur pose les questions une fois, puis ne garde que les aides qui correspondent à la situation de la personne.
 
+<img src="images/tri-des-aides.webp" width="100%" alt="Un téléphone posé devant le mur de tiroirs affiche trois lignes cochées ; à côté, des fiches jaunes sont rangées en ligne.">
+
 ## Le simulateur
 
-<img src="images/simulateur-trois-ecrans.webp" width="100%" alt="Trois écrans du simulateur sur téléphone : la première question, le nombre d'aides à demander, puis le plan d'action qui commence par la CAF.">
+<picture>
+  <source media="(max-width: 600px)" srcset="images/simulateur-ecran-telephone.webp">
+  <img src="images/simulateur-trois-ecrans.webp" width="100%" alt="Écrans du simulateur sur téléphone : le nombre d'aides à demander, puis le plan d'action rangé par organisme.">
+</picture>
 
 <sub>Vrais écrans du site, avec un profil inventé.</sub>
 
@@ -25,8 +30,6 @@ Le simulateur pose les questions une fois, puis ne garde que les aides qui corre
 Le calcul repose sur **les pages officielles** (service-public.fr, France Travail, Unédic, CAF, Assurance maladie, Urssaf). 49 montants sont calculés ou encadrés par une fourchette. Pour les autres, seul l'organisme peut répondre, et le site le dit.
 
 ## Le site autour
-
-<img src="images/tri-des-aides.webp" width="100%" alt="Un téléphone posé devant le mur de tiroirs affiche trois lignes cochées ; à côté, des fiches jaunes sont rangées en ligne.">
 
 - **[7 guides](https://mesdroitschomage.fr/guides/)** : l'allocation, son calcul, sa durée, l'inscription, la démission, la rupture conventionnelle, le licenciement.
 - **[53 articles](https://mesdroitschomage.fr/blog/)** : un cas précis par article, relié à son guide.
