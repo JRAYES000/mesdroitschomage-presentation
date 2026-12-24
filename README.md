@@ -33,7 +33,7 @@ Le calcul repose sur **les pages officielles** (service-public.fr, France Travai
 
 - **[7 guides](https://mesdroitschomage.fr/guides/)** : l'allocation, son calcul, sa durée, l'inscription, la démission, la rupture conventionnelle, le licenciement.
 - **[53 articles](https://mesdroitschomage.fr/blog/)** : un cas précis par article, relié à son guide.
-- **[Un forum](https://forum.mesdroitschomage.fr/)** : gratuit, avec un espace abonnés à 15 € par mois, sans engagement.
+- **[Un forum](https://forum.mesdroitschomage.fr/)** : gratuit.
 
 <sub>Nombre de pages relevé dans le plan du site le 23/12/2026.</sub>
 
